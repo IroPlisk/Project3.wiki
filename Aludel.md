@@ -14,4 +14,5 @@ Ash Infused Stone = 1x Stone Block + 1x Ash\
 Small Alchemical Bag = 1x Bundle + 8x Verdant Dust\
 Medium Alchemical Bag = 1x Small Alchemical Bag + 8x Azure Dust\
 Large Alchemical Bag = 1x Medium Alchemical Bag + 8x Amaranthine Dust
+Philosophers Stone = 1x Minium Stone + 4x Irridescent Dust
 
