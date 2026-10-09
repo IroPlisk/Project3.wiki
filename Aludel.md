@@ -6,12 +6,12 @@ The Aludel is also the first "Multiblock" one can make, requiring a Glass Bell a
 
 It is also used to craft many other items fundamental to progress in the mod, here follows the recipes:
 
-Minium Stone = 1x Inert Stone + 4x Minium Dust
-Crystal Ball = 1x Glass Block + 8x Verdant Dust
-Knowledge Tome = 1x Book + 2x Azure Dust
-Chalk = 1x Calcite Block + 3x Ash
-Ash Infused Stone = 1x Stone Block + 1x Ash
-Small Alchemical Bag = 1x Bundle + 8x Verdant Dust
-Medium Alchemical Bag = 1x Small Alchemical Bag + 8x Azure Dust
+Minium Stone = 1x Inert Stone + 4x Minium Dust\
+Crystal Ball = 1x Glass Block + 8x Verdant Dust\
+Knowledge Tome = 1x Book + 2x Azure Dust\
+Chalk = 1x Calcite Block + 3x Ash\
+Ash Infused Stone = 1x Stone Block + 1x Ash\
+Small Alchemical Bag = 1x Bundle + 8x Verdant Dust\
+Medium Alchemical Bag = 1x Small Alchemical Bag + 8x Azure Dust\
 Large Alchemical Bag = 1x Medium Alchemical Bag + 8x Amaranthine Dust
 
